@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "digitz",
+  "kind": "instrument",
+  "style": "polysynth",
+  "family": "Synth",
+  "tags": ["digital", "polyphonic", "vintage", "sampler", "piano", "organ", "pads", "bass"],
+  "clap": ["instrument", "synthesizer", "stereo"],
+  "vst3": "Instrument|Synth"
+}

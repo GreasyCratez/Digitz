@@ -1,0 +1,22 @@
+{
+  "id": "digitz",
+  "name": "Digitz",
+  "author": "GreasyCratez",
+  "repo": "GreasyCratez/Digitz",
+  "kind": "instrument",
+  "license": "MIT",
+  "summary": "Sample-and-synthesis polysynth after the digital synths of the late 1980s: four sources of attack samples, loops, drums and single-cycle waves, ring modulation, two filters, six machine characters, sync, pulse width, chasing notes and two effect units with 15 types. 214 waves, drawable harmonics, up to 16 voices, 140 programs.",
+  "style": "polysynth",
+  "tags": [
+    "digital",
+    "polyphonic",
+    "vintage",
+    "sampler",
+    "piano",
+    "organ",
+    "pads",
+    "bass"
+  ],
+  "min_os": "3.10.1",
+  "screenshot": "https://raw.githubusercontent.com/GreasyCratez/Digitz/v0.2.0/docs/screenshots/digitz.png"
+}

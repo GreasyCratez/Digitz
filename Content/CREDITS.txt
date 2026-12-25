@@ -1,0 +1,106 @@
+Digitz sample ROM (c) 2026 GreasyCratez, MIT licence like the rest of the plugin.
+Every sample is a render of one of our own instruments or is made from numbers in tools/make_rom.py.
+There are no recordings or samples by anyone else in it, and nothing from any other maker's instrument.
+
+House Grand   Grandz "House Chords"
+Soft Grand    Grandz "First Light"
+Tack Grand    Grandz "Ragtime Tacks"
+Tine Piano    Tinez "Brass and Steel"
+Reed Piano    Tinez "Reed Bark"
+Funk Clav     Clavz "Tight Pocket"
+Quill Keys    Clavz "Parlour"
+Ping Organ    Drawbarz "Just The Ping"
+Bop Organ     Drawbarz "Hard Bop"
+Full Organ    Drawbarz "Full Tilt"
+Hush Organ    Drawbarz "Theatre Hush"
+Squeeze Box   Breathz "Squeeze Box"
+Slap Bass     Bassz "Bright Slap"
+Pick Bass     Bassz "Pick Rock"
+Finger Bass   Bassz "Finger Bass"
+Fretless      Bassz "Singing Fretless"
+Upright       Uprightz "Old Carved Bass"
+Rubber Bass   Monoz "Round Mound"
+Neon Bass     Juicez "Eighties Bass"
+Boom Bass     Undertonez "Sub Pedal"
+Nylon         Acousticz "Concert Nylon"
+Steel String  Acousticz "Clean Dreadnought"
+Mute Guitar   Breathz "Muted Guitar"
+Clean Guitar  Electricz "Straight Into The Desk"
+Lead Guitar   Electricz "Brit Lead"
+Koto          Breathz "Koto"
+Sitar         Breathz "Sitar Twang"
+Harp          Harpz "Ebony and Gold"
+Pizzicato     Formantz "Pizz Strings"
+Violins       Velvetz "Violins 4'"
+Strings       Velvetz "Velvet Ensemble"
+Quartet       Breathz "String Quartet"
+Cello         Breathz "Solo Cello"
+Brass Row     Breathz "Brass Section"
+Stab Brass    Juicez "Jump Stab"
+Trumpet       Breathz "Blazing Trumpet"
+Mute Brass    Breathz "Muted Mile"
+Soft Horn     Breathz "Soft Horn"
+Tenor Sax     Saxz "Last Train Tenor"
+Alto Sax      Saxz "Bright Alto"
+Clarinet      Saxz "Black Wood"
+Oboe          Breathz "Morning Oboe"
+Flute         Breathz "Concert Flute"
+Pan Pipe      Breathz "Pan Pipes"
+Bottle        Breathz "Bottle"
+Bamboo        Breathz "Temple Shaku"
+Choir         Velvetz "Human Voices"
+Oohs          Formantz "Oo Choir"
+Men           Velvetz "Men Low"
+Women         Velvetz "Women High"
+Whispers      Velvetz "Whispered"
+Doo           Formantz "Doo Choir"
+Marimba       Malletz "Yarn and Rosewood"
+Xylophone     Malletz "Bright Xylophone"
+Vibes         Malletz "No Motor"
+Kalimba       Malletz "Thumbs"
+Tubes         Malletz "Tower Tubes"
+Music Box     Malletz "Wind It Up"
+Celeste       Malletz "Paper Celeste"
+Oil Drum      Malletz "Oil Drum Sun"
+Bronze        Malletz "Bronze Kettles"
+Wine Glass    Malletz "Wine Glass Row"
+Glass Bell    Formantz "Glass Bell"
+Log Drum      Malletz "Hollow Log"
+Hammer        from House Grand
+Thumb         from Slap Bass
+Pluck         from Steel String
+Quill         from Quill Keys
+Chiff         from Pan Pipe
+Blip          from Ping Organ
+Mallet        from Marimba
+Lip           from Trumpet
+Tick          made in tools/make_rom.py
+Clank         made in tools/make_rom.py
+Grand Hit     made in tools/make_rom.py
+Breath        made in tools/make_rom.py
+White Noise   made in tools/make_rom.py
+Back Grand    from House Grand
+Back Bell     from Tubes
+Back Choir    from Choir
+Kit Studio    GreasyDrumz "Crate"
+Kit Club      GreasyDrumz "Warehouse"
+Kit Hands     Handz "Shaker Drawer"
+Loop Lantern  made in tools/make_rom.py
+Loop Rattle   made in tools/make_rom.py
+Loop Voices   made in tools/make_rom.py
+Loop Works    made in tools/make_rom.py
+Vibe Tap      from Vibes
+Glass Tap     from Glass Bell
+Tine Tap      from Kalimba
+Log Tap       from Log Drum
+Bow Bite      from Cello
+Reed Bite     from Tenor Sax
+Horn Bite     from Stab Brass
+Pipe Spit     from Bamboo
+Steam         made in tools/make_rom.py
+Scrape        made in tools/make_rom.py
+Shimmer       made in tools/make_rom.py
+Spectrum      made in tools/make_rom.py
+Loop Chatter  made in tools/make_rom.py
+Loop Carousel made in tools/make_rom.py
+Loop Piston   made in tools/make_rom.py

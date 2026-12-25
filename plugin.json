@@ -1,0 +1,18 @@
+{
+  "name": "Digitz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.2.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Dgtz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/digitz-arm32.so",
+  "file64": "VST/digitz-arm64.so",
+  "description": "Sample-and-synthesis synthesizer in the manner of the digital synths of the late 1980s. Four sources play attack samples, loops, drums and single-cycle waves; pairs can ring-modulate; two filters run side by side or in series; every source has a six-stage envelope with its own delay. A Machine switch changes the converters and the filters between six characters of that time; sources can sync, change their pulse width, trade places and answer each other in time; two effect units with fifteen types follow. 214 waves, 16 drawable harmonics, up to 16 voices, 140 programs.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}
